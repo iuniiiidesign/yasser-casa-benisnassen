@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-gold-50: #FAF8F2;
+  --color-gold-100: #F3ECE0;
+  --color-gold-200: #E6D8C1;
+  --color-gold-500: #C49A45;
+  --color-gold-600: #AA8237;
+  --color-gold-700: #8C6626;
+  
+  --color-brand-950: #0C121E;
+  --color-brand-900: #141F32;
+  --color-brand-800: #21304A;
+  --color-brand-700: #324564;
+  
+  --color-sand-50: #FAF9F5;
+  --color-sand-100: #F3F1E8;
+  --color-sand-200: #E6E2D3;
+  --color-sand-300: #D4CDBC;
+  
+  --color-terracotta-500: #C27D56;
+  --color-terracotta-600: #A8653F;
+}
+
+body {
+  background-color: #FAF9F5;
+  color: #111622;
+  font-family: var(--font-sans);
+}
+
+.font-serif-elegant {
+  font-family: var(--font-serif);
+}
+
+.font-serif-luxury {
+  font-family: var(--font-serif);
+}
+
+.brand-gradient {
+  background: linear-gradient(135deg, #0C121E 0%, #17233B 100%);
+}
+
+.luxury-gradient {
+  background: linear-gradient(135deg, #0C121E 0%, #17233B 100%);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #AA8237 100%);
+}
+
+.sand-gradient {
+  background: linear-gradient(180deg, #FAF9F5 0%, #F3F1E8 100%);
+}
