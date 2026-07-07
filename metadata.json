@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Casa Beni-Snassen",
+  "description": "Investing, buying, selling, and renovating premium real estate in Spain and the Mediterranean. Request a custom consultation or receive a smart AI-powered investment brief.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
